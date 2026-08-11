@@ -2,6 +2,9 @@
 
 A premium, cinematic developer portfolio website designed to showcase academic timeline milestones, verified technical certifications, and end-to-end full-stack software applications.
 
+## 🌐 Live Website
+The live portfolio is deployed at: **[https://ganeshshastri.in](https://ganeshshastri.in)**
+
 ## 🚀 Live Local Server
 To run this project locally, start a PHP development server in the root directory:
 ```bash
